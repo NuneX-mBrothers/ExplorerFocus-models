@@ -1,4 +1,4 @@
-ExplorerFocus — copies of third-party model files (release «models-1» of NuneX-mBrothers/ExplorerFocus-models)
+ExplorerFocus — copies of third-party model files (release «models-2» of NuneX-mBrothers/ExplorerFocus-models)
 ========================================================================
 
 These are UNMODIFIED copies of files published by their authors. Each one is listed with its original source and
@@ -49,6 +49,11 @@ order, they are byte-for-byte the original file (same SHA-256).
   Source:  https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX (from https://huggingface.co/hexgrad/Kokoro-82M)
   Licence: Apache-2.0
   Files:   af_alloy.bin, af_aoede.bin, af_bella.bin, af_heart.bin, af_jessica.bin, af_kore.bin, af_nicole.bin, af_nova.bin, af_river.bin, af_sarah.bin, af_sky.bin, am_adam.bin, am_echo.bin, am_eric.bin, am_fenrir.bin, am_liam.bin, am_michael.bin, am_onyx.bin, am_puck.bin, am_santa.bin, bf_alice.bin, bf_emma.bin, bf_isabella.bin, bf_lily.bin, bm_daniel.bin, bm_fable.bin, bm_george.bin, bm_lewis.bin
+
+* PP-HumanSeg (ONNX, 2023mar) — separating the person from the background (camera)
+  Source:  https://huggingface.co/opencv/opencv_zoo (from https://github.com/PaddlePaddle/PaddleHub)
+  Licence: Apache-2.0
+  Files:   human_segmentation_pphumanseg_2023mar.onnx
 
 * MisakiSharp 2.2.0 (NuGet package, by Lyrcaxis) — English pronunciation
   Source:  https://www.nuget.org/packages/MisakiSharp/2.2.0
@@ -176,8 +181,11 @@ SOFTWARE.
 
 
 Apache License 2.0 (Kokoro-82M and its voices, the ONNX conversion by onnx-community, LMT-60 by NiuTrans, the GGUF
-quantizations by mradermacher, MisakiSharp by Lyrcaxis)
+quantizations by mradermacher, MisakiSharp by Lyrcaxis, PP-HumanSeg by the PaddlePaddle Authors with the ONNX conversion by
+OpenCV Zoo)
 ------------------------------------------------------------------------
+
+PP-HumanSeg: Copyright (c) 2021 PaddlePaddle Authors. All Rights Reserved. (No NOTICE file is published with it.)
 
 Apache License
                            Version 2.0, January 2004

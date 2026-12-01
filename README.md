@@ -1,7 +1,8 @@
 # ExplorerFocus — model files (copy)
 
 Unmodified copies of the third-party model files that [ExplorerFocus](https://github.com/NuneX-mBrothers/ExplorerFocus)
-downloads on first use (voices, translation, speech recognition). They are the assets of the release **models-1**.
+downloads on first use (voices, translation, speech recognition, the camera background). They are the assets of the release
+**models-2**; the release **models-1** stays for the earlier versions of the app.
 
 ExplorerFocus always downloads from the **original source first** (Hugging Face, NuGet, GitHub). Only when that site is
 blocked on the user's network does the app **offer** these identical copies instead, and the user decides. Every file is
